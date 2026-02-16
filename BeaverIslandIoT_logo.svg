@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="lakeGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c7ed6" />
+      <stop offset="100%" stop-color="#12b886" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="#f8fafc" />
+  <g transform="translate(140,60)">
+    <path d="M260,40
+             C300,30 345,45 380,70
+             C415,95 455,120 500,130
+             C545,140 585,175 610,220
+             C635,265 640,315 625,360
+             C610,405 575,440 530,455
+             C485,470 455,500 420,520
+             C385,540 350,535 320,510
+             C290,485 250,485 220,460
+             C190,435 175,400 170,360
+             C165,320 140,290 125,260
+             C110,230 115,190 135,160
+             C155,130 180,110 205,95
+             C230,80 235,50 260,40 Z"
+          fill="none" stroke="url(#lakeGradient)" stroke-width="8" />
+    <path d="M300,120
+             C330,115 360,130 380,150
+             C400,170 430,185 460,190
+             C490,195 515,225 525,255
+             C535,285 535,320 520,345
+             C505,370 475,390 445,400
+             C415,410 395,430 370,445
+             C345,460 320,455 300,440
+             C280,425 255,420 235,405
+             C215,390 205,365 202,340
+             C199,315 185,295 175,275
+             C165,255 168,225 183,205
+             C198,185 218,170 238,160
+             C258,150 270,125 300,120 Z"
+          fill="url(#lakeGradient)" opacity="0.15" />
+  </g>
+  <g text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#0b7285">
+    <text x="600" y="270" font-size="56" font-weight="700">Beaver Island</text>
+    <text x="600" y="330" font-size="44" font-weight="600">IoT Instruments</text>
+    <rect x="370" y="350" width="460" height="6" fill="#0b7285" rx="3" />
+    <text x="600" y="410" font-size="20" font-weight="500" letter-spacing="4">MICHIGAN</text>
+  </g>
+</svg>
